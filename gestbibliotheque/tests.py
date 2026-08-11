@@ -28,7 +28,7 @@ class APItestAuteur(APITestCase):
             }
         ]
         
-        self.assertEqual(resultat,response.json())
+        self.assertEqual(resultat,response.json()['results'])
 
         # test pour le detail
     def test_detail_auteur(self):
@@ -109,7 +109,7 @@ class APITestLivre(APITestCase):
             }
         ]
 
-        self.assertEqual(resultat_attendu,response.json())
+        self.assertEqual(resultat_attendu,response.json()['results'])
 
     # test detail 
     def test_detail_livre(self):

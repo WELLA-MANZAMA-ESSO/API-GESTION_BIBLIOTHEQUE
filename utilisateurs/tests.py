@@ -27,7 +27,7 @@ class ApitestUtilisateur(APITestCase):
         }
         ]
 
-        self.assertEqual(resultat_attendu,response.json())
+        self.assertEqual(resultat_attendu,response.json()['results'])
     # test detail user
 
     def test_detail_user(self):
